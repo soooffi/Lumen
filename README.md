@@ -6,7 +6,7 @@ low-cost edge hardware.
 
 This repository hosts the research paper behind the project.
 
-📄 **[Read the paper (PDF)](Paper .pdf)**
+📄 **[Read the paper (PDF)](./Paper .pdf)**
 
 Authors: **Sofia Grumelli**, **Anthony Gerardo Giuliano** — Politecnico di Milano
 
